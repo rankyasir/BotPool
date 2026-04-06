@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hire AI Chatbot Developers & Freelance AI Experts | Botpool</title>
+  <meta name="description" content="Botpool is the #1 platform to hire AI chatbot developers and freelance AI experts. Verified talent, smart matching, and secure payments. The best Fiverr & Upwork alternative for AI services." />
+  <meta name="keywords" content="AI chatbot developers, freelance AI experts, hire AI developers, AI freelance marketplace, Botpool" />
+  <link rel="canonical" href="https://www.botpool.ai" />
+  <meta property="og:title" content="Hire AI Chatbot Developers & Freelance AI Experts | Botpool" />
+  <meta property="og:description" content="The AI-powered freelance marketplace. Hire top AI chatbot developers and freelance AI experts." />
+  <meta property="og:url" content="https://www.botpool.ai" />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:        #f5f3ee;
+      --bg2:       #ede9e0;
+      --surface:   #ffffff;
+      --border:    #d8d2c6;
+      --border2:   #c4bdb0;
+      --ink:       #1a1713;
+      --ink2:      #4a4540;
+      --ink3:      #7a736a;
+      --lime:      #b8f04a;
+      --lime-dk:   #7ab520;
+      --olive:     #5a6642;
+      --teal:      #2a7a6e;
+      --teal-lt:   #d4f0ec;
+      --orange:    #d45a1a;
+      --orange-lt: #fae8da;
+      --radius:    14px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ─ NOISE TEXTURE OVERLAY ─ */
+    body::after {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+      pointer-events: none;
+      z-index: 1000;
+    }
+
+    a { color: inherit; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* ─ NAV ─ */
+    nav {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+      position: sticky;
+      top: 0;
+      z-index: 200;
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-family: 'Clash Display', sans-serif;
+      font-weight: 700;
+      font-size: 1.45rem;
+      color: var(--ink);
+      text-decoration: none;
+      letter-spacing: -0.5px;
+    }
+    .logo em { color: var(--olive); font-style: normal; }
+    .nav-btn {
+      background: var(--ink);
+      color: var(--lime);
+      border: none;
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      letter-spacing: 0.2px;
+      transition: background 0.2s;
+    }
+    .nav-btn:hover { background: var(--olive); }
+
+    /* ─ HERO ─ */
+    .hero {
+      padding: 96px 0 80px;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+    @media (max-width: 760px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+      .hero-right { display: none; }
+    }
+    .tag-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--olive);
+      color: var(--lime);
+      padding: 5px 14px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .tag-chip .blink {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--lime);
+      animation: blink 1.8s infinite;
+    }
+    @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+
+    .hero h1 {
+      font-family: 'Clash Display', sans-serif;
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -2px;
+      color: var(--ink);
+      margin-bottom: 22px;
+    }
+    .hero h1 u {
+      text-decoration: none;
+      position: relative;
+    }
+    .hero h1 u::after {
+      content: '';
+      position: absolute;
+      left: 0; bottom: -4px; right: 0;
+      height: 5px;
+      background: var(--lime);
+      border-radius: 3px;
+    }
+    .hero p {
+      color: var(--ink2);
+      font-size: 1.05rem;
+      font-weight: 300;
+      max-width: 460px;
+      margin-bottom: 36px;
+    }
+    .hero-btns { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn-dark {
+      background: var(--ink);
+      color: var(--lime);
+      padding: 13px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-dark:hover { background: #2e2a26; transform: translateY(-1px); }
+    .btn-light {
+      background: transparent;
+      border: 1.5px solid var(--border2);
+      color: var(--ink);
+      padding: 13px 30px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-light:hover { border-color: var(--olive); background: rgba(90,102,66,0.05); }
+
+    /* ─ HERO RIGHT PANEL ─ */
+    .hero-right {
+      position: relative;
+    }
+    .hero-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-panel::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, var(--lime), var(--teal));
+    }
+    .panel-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--ink3);
+      margin-bottom: 18px;
+    }
+    .freelancer-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--bg2);
+    }
+    .freelancer-row:last-child { border-bottom: none; }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 700; font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+    .av-a { background: #d4f0ec; color: var(--teal); }
+    .av-b { background: var(--orange-lt); color: var(--orange); }
+    .av-c { background: #e4edda; color: var(--olive); }
+    .av-d { background: #fef3c7; color: #92400e; }
+    .fr-info { flex: 1; }
+    .fr-name { font-weight: 600; font-size: 0.92rem; color: var(--ink); }
+    .fr-skill { font-size: 0.8rem; color: var(--ink3); }
+    .fr-badge {
+      background: var(--bg2);
+      border-radius: 50px;
+      padding: 4px 12px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--olive);
+    }
+    .stars { color: #f59e0b; font-size: 0.78rem; letter-spacing: 1px; }
+
+    /* ─ SECTION COMMON ─ */
+    section { padding: 90px 0; }
+    .sec-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-bottom: 10px;
+    }
+    .sec-title {
+      font-family: 'Clash Display', sans-serif;
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-weight: 700;
+      letter-spacing: -1.2px;
+      line-height: 1.15;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+    .sec-sub {
+      color: var(--ink2);
+      font-size: 1rem;
+      font-weight: 300;
+      max-width: 540px;
+    }
+
+    /* ─ WHY ─ */
+    .why { background: var(--bg2); }
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+      margin-top: 50px;
+    }
+    .w-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 28px;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .w-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(26,23,19,0.08); }
+    .w-icon {
+      width: 46px; height: 46px;
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+      margin-bottom: 18px;
+    }
+    .ic-teal { background: var(--teal-lt); }
+    .ic-lime { background: #e6f7cc; }
+    .ic-orange { background: var(--orange-lt); }
+    .w-card h3 {
+      font-family: 'Clash Display', sans-serif;
+      font-weight: 600;
+      font-size: 1.08rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+      letter-spacing: -0.4px;
+    }
+    .w-card p { color: var(--ink3); font-size: 0.93rem; line-height: 1.65; }
+
+    /* ─ HOW ─ */
+    .how-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 32px;
+      margin-top: 54px;
+      position: relative;
+    }
+    .how-grid::after {
+      content: '';
+      position: absolute;
+      top: 28px; left: 12%; right: 12%;
+      height: 1px;
+      border-top: 2px dashed var(--border2);
+      z-index: 0;
+    }
+    @media (max-width: 640px) { .how-grid::after { display: none; } }
+    .how-step {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .how-num {
+      width: 56px; height: 56px; border-radius: 50%;
+      background: var(--ink);
+      color: var(--lime);
+      display: flex; align-items: center; justify-content: center;
+      font-family: 'Clash Display', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      margin: 0 auto 20px;
+    }
+    .how-step h3 {
+      font-family: 'Clash Display', sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      color: var(--ink);
+      margin-bottom: 8px;
+      letter-spacing: -0.3px;
+    }
+    .how-step p { color: var(--ink3); font-size: 0.9rem; }
+
+    /* ─ CATEGORIES ─ */
+    .cats { background: var(--bg2); }
+    .cat-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 48px;
+    }
+    .cat-tag {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 10px 20px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--ink2);
+      transition: background 0.2s, border-color 0.2s, color 0.2s;
+      cursor: default;
+    }
+    .cat-tag:hover { background: var(--olive); border-color: var(--olive); color: #fff; }
+    .cat-tag.linked { cursor: pointer; }
+
+    /* ─ FAQ ─ */
+    .faq-list { margin-top: 50px; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.97rem;
+      text-align: left;
+      padding: 20px 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .faq-q:hover { color: var(--teal); }
+    .faq-toggle {
+      width: 26px; height: 26px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border2);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      font-size: 1rem;
+      color: var(--ink2);
+      transition: all 0.2s;
+    }
+    .faq-item.open .faq-toggle {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--lime);
+    }
+    .faq-ans {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s;
+      padding: 0 24px;
+      color: var(--ink2);
+      font-size: 0.94rem;
+      font-weight: 300;
+      line-height: 1.72;
+    }
+    .faq-item.open .faq-ans { max-height: 300px; padding: 0 24px 20px; }
+
+    /* ─ CTA ─ */
+    .cta-band { background: var(--ink); padding: 90px 0; }
+    .cta-inner { text-align: center; max-width: 680px; margin: 0 auto; }
+    .cta-inner h2 {
+      font-family: 'Clash Display', sans-serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 700;
+      letter-spacing: -1.5px;
+      color: #fff;
+      margin-bottom: 16px;
+    }
+    .cta-inner h2 span { color: var(--lime); }
+    .cta-inner p { color: #9e9890; font-size: 1rem; margin-bottom: 36px; font-weight: 300; }
+    .cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+    .btn-lime {
+      background: var(--lime);
+      color: var(--ink);
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.97rem;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-lime:hover { background: #cdfb55; transform: translateY(-1px); }
+    .btn-ghost {
+      border: 1.5px solid #3a3730;
+      color: #b0a898;
+      padding: 14px 32px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.97rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-ghost:hover { border-color: #666055; color: #d4cfc7; }
+
+    /* ─ FOOTER ─ */
+    footer {
+      background: var(--bg);
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--ink3);
+    }
+    footer a { color: var(--olive); text-decoration: none; font-weight: 500; }
+    footer a:hover { text-decoration: underline; }
+
+    /* ─ FADE IN ─ */
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.65s, transform 0.65s; }
+    .reveal.in { opacity: 1; transform: none; }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="container nav-inner">
+    <a href="https://www.botpool.ai" class="logo">Bot<em>pool</em></a>
+    <a href="https://www.botpool.ai" class="nav-btn">Get Started Free →</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <div class="tag-chip"><span class="blink"></span> AI Freelance Marketplace</div>
+        <h1>Hire Top <u>AI Chatbot<br>Developers</u><br>Today</h1>
+        <p>Botpool connects you with vetted <a href="https://www.botpool.ai" style="color:var(--teal);font-weight:500;text-decoration:none;">freelance AI experts</a> ready to build, automate, and innovate — faster than any generalist platform.</p>
+        <div class="hero-btns">
+          <a href="https://www.botpool.ai" class="btn-dark">AI chatbot developers</a>
+          <a href="https://www.botpool.ai" class="btn-light">freelance AI experts</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-panel">
+          <p class="panel-label">Available Now on Botpool</p>
+          <div class="freelancer-row">
+            <div class="avatar av-a">SR</div>
+            <div class="fr-info">
+              <div class="fr-name">Sara R.</div>
+              <div class="fr-skill">LLM Engineer · Fine-tuning</div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <span class="fr-badge">AI Dev</span>
+          </div>
+          <div class="freelancer-row">
+            <div class="avatar av-b">MK</div>
+            <div class="fr-info">
+              <div class="fr-name">Mike K.</div>
+              <div class="fr-skill">Chatbot Architect · RAG</div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <span class="fr-badge">Top Rated</span>
+          </div>
+          <div class="freelancer-row">
+            <div class="avatar av-c">PN</div>
+            <div class="fr-info">
+              <div class="fr-name">Priya N.</div>
+              <div class="fr-skill">NLP Specialist · Automation</div>
+              <div class="stars">★★★★☆</div>
+            </div>
+            <span class="fr-badge">NLP</span>
+          </div>
+          <div class="freelancer-row">
+            <div class="avatar av-d">JL</div>
+            <div class="fr-info">
+              <div class="fr-name">James L.</div>
+              <div class="fr-skill">Prompt Engineer · GPT</div>
+              <div class="stars">★★★★★</div>
+            </div>
+            <span class="fr-badge">Expert</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY BOTPOOL -->
+<section class="why">
+  <div class="container">
+    <p class="sec-label reveal">Why Botpool</p>
+    <h2 class="sec-title reveal">Built for AI Work,<br>Not Borrowed from General Platforms</h2>
+    <p class="sec-sub reveal">Generic freelance platforms weren't designed for AI projects. Botpool is — with specialized vetting, smarter matching, and a community that speaks your language.</p>
+    <div class="why-grid">
+      <div class="w-card reveal">
+        <div class="w-icon ic-teal">🤖</div>
+        <h3>Verified AI Specialists</h3>
+        <p>Every freelancer is vetted for real AI expertise — chatbot development, LLM fine-tuning, automation, NLP, and beyond.</p>
+      </div>
+      <div class="w-card reveal">
+        <div class="w-icon ic-lime">⚡</div>
+        <h3>Instant Smart Matching</h3>
+        <p>Our AI-powered engine connects you with the right talent in minutes. Post a project and get tailored proposals fast.</p>
+      </div>
+      <div class="w-card reveal">
+        <div class="w-icon ic-orange">🔒</div>
+        <h3>Escrow-Secured Payments</h3>
+        <p>Funds are held safely until you approve. Pay only when you're satisfied — zero financial risk for clients.</p>
+      </div>
+      <div class="w-card reveal">
+        <div class="w-icon ic-teal">🌍</div>
+        <h3>Global Verified Network</h3>
+        <p>Access AI professionals worldwide. Geography is no barrier — great talent is always one click away on Botpool.</p>
+      </div>
+      <div class="w-card reveal">
+        <div class="w-icon ic-lime">📊</div>
+        <h3>Real-Time Project Tracking</h3>
+        <p>Monitor milestones, communicate directly, and keep every AI project on track with built-in management tools.</p>
+      </div>
+      <div class="w-card reveal">
+        <div class="w-icon ic-orange">🚀</div>
+        <h3>Scale Your AI Team</h3>
+        <p>From a solo sprint to a full hybrid team — Botpool scales with your ambitions, whether startup or enterprise.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="container">
+    <p class="sec-label reveal">How It Works</p>
+    <h2 class="sec-title reveal">Three Steps to Done</h2>
+    <div class="how-grid">
+      <div class="how-step reveal">
+        <div class="how-num">1</div>
+        <h3>Browse or Post</h3>
+        <p>Explore top AI chatbot developers by skill category, or post your project and let the right talent find you.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-num">2</div>
+        <h3>Connect & Hire</h3>
+        <p>Message freelancers, review offers, and hire in one click. Fast, transparent, and completely friction-free.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-num">3</div>
+        <h3>Deliver & Pay Securely</h3>
+        <p>Track progress, approve milestones, and release payment only when you're 100% satisfied with the result.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="cats">
+  <div class="container">
+    <p class="sec-label reveal">Top AI Services</p>
+    <h2 class="sec-title reveal">Explore What You Can Build</h2>
+    <p class="sec-sub reveal">Our freelance AI experts cover every AI discipline — from day-one prototypes to production-grade systems.</p>
+    <div class="cat-grid">
+      <span class="cat-tag linked">💬 Chatbot Development</span>
+      <span class="cat-tag linked">🧠 LLM Fine-Tuning</span>
+      <span class="cat-tag">⚙️ AI Automation</span>
+      <span class="cat-tag">📝 Prompt Engineering</span>
+      <span class="cat-tag">🔍 NLP & Text Analysis</span>
+      <span class="cat-tag">🖼️ AI Image Generation</span>
+      <span class="cat-tag">📊 ML Model Training</span>
+      <span class="cat-tag">🔗 API Integration</span>
+      <span class="cat-tag">🤖 RAG Applications</span>
+      <span class="cat-tag">🛡️ AI Safety Review</span>
+      <span class="cat-tag">🎙️ Voice AI & STT</span>
+      <span class="cat-tag">📱 AI App Development</span>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <p class="sec-label reveal">FAQ</p>
+    <h2 class="sec-title reveal">Questions Answered</h2>
+    <div class="faq-list">
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          What is Botpool and who is it for?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Botpool is an AI-powered freelance marketplace designed for businesses and developers who need AI expertise. Whether you want to hire AI chatbot developers for a specific project or build a full hybrid AI team, Botpool provides smart matching, verified talent, and secure payments — all in one place.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          How is Botpool different from Fiverr or Upwork?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Unlike generalist platforms, Botpool is purpose-built for AI work. Every freelancer is vetted specifically for AI skills. Our smart matching is trained on AI project types, and the community understands the unique workflows of LLM development, automation, and chatbot engineering — making it the superior alternative for AI services.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          Can I hire AI chatbot developers for custom projects?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Absolutely. Post a custom project with your requirements, budget, and timeline. Freelance AI experts will submit proposals tailored to your needs. You review, compare, interview, and hire — backed by our secure escrow payment system throughout.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          Is it free to join Botpool as a freelancer?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Yes — joining as a freelancer is completely free. Create your profile, build your portfolio, and start applying to projects immediately. A small commission is only deducted upon successful project completion, meaning you only share earnings when you earn them.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          What types of AI skills are available on Botpool?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Botpool covers the full spectrum of AI specializations: chatbot development, LLM fine-tuning, prompt engineering, NLP, AI automation, machine learning model training, RAG application development, AI image generation, voice AI, API integrations, and AI safety review. If it's AI, you'll find an expert here.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          How are payments protected on Botpool?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Botpool uses an escrow-based payment model. Client funds are held securely and released to the freelancer only after you confirm the work meets your expectations. This creates a fair, risk-free environment for both parties on every single transaction.</div>
+      </div>
+
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="tog(this)">
+          Can I build a full AI team through Botpool?
+          <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-ans">Yes. Botpool is built for both one-off projects and long-term hybrid team assembly. Hire individual specialists or build a complete team of AI developers, designers, and strategists for ongoing collaboration. The platform scales with your project — from a single sprint to enterprise-level engagements.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-inner reveal">
+      <h2>Ready to Build<br><span>Something Remarkable?</span></h2>
+      <p>Join thousands of businesses and freelancers on the platform designed for the future of AI work.</p>
+      <div class="cta-btns">
+        <a href="https://www.botpool.ai" class="btn-lime">freelance AI experts</a>
+        <a href="https://www.botpool.ai" class="btn-ghost">AI chatbot developers</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <p>© 2025 <a href="https://www.botpool.ai">Botpool</a> · The AI-Powered Freelance Marketplace · All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  function tog(btn) {
+    const item = btn.closest('.faq-item');
+    const open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-toggle').textContent = '+';
+    });
+    if (!open) {
+      item.classList.add('open');
+      btn.querySelector('.faq-toggle').textContent = '×';
+    }
+  }
+
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('in'), i * 55);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>
